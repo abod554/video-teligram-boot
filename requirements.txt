@@ -1,3 +1,6 @@
-python-telegram-bot>=20.0
-yt-dlp
+python-telegram-bot[webhooks]>=20.0
+yt-dlp>=2025.05.22
 pyktok
+gallery-dl
+curl_cffi
+bgutil-ytdlp-pot-provider
