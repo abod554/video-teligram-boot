@@ -1,0 +1,12 @@
+# Secrets
+.env
+*.env
+token.txt
+
+# Downloads & temp
+downloads/
+__pycache__/
+*.pyc
+
+# Logs
+*.log
